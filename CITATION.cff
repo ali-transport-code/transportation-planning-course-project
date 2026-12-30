@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Transportation Planning Course Project: From Trip Generation to Mode Choice"
+type: dataset
+authors:
+  - family-names: "Bagheri"
+    given-names: "Ali"
+    affiliation: "University of Tehran"
+year: 2026
